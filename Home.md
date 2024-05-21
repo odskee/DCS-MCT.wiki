@@ -11,6 +11,7 @@ Some of the main features available in the current release of MCT are:
 * TacRes Analyser - Easily extract your flight time from a TacView recording
 * Tools and Calculators - a growing number of tools useful for various Op Planning tasks.
 * Auto-Coordinate Format Conversion - enter coordinates in any valid format for auto-conversion to the selected coordinate type.
+* DCS Miz import - import Assets and Intel from a DCS .Miz file.
 * Plenty more...
 
 <br />
