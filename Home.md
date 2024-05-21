@@ -25,12 +25,12 @@ Some of the main features available in the current release of MCT are:
 <br /> <br />
 
 ## Requirements
-The requirements for MCT should be pretty minimal, for the best experience you will need:
+The requirements for MCT should be pretty minimal, for the best experience you will need (for your platform of choice):
 
 * Windows - .NET8 or higher & Windows 10.0.19043.0 (May 2021 Update)
-* Android 7.0 (API 24) or higher
-* iOS 14 or higher
-* macOS 11 or higher (using Mac Catalyst)
+* Android -  7.0 (API 24) or higher
+* iOS - 14 or higher
+* macOS - 11 or higher (using Mac Catalyst)
 
 <br /> <br />
 
