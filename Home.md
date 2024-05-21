@@ -38,7 +38,7 @@ MCT has a growing number of tools available, which you can find on the 'Tools' p
 
 ### Calculators
 <br />
-Currently support is the conversion between Feet and Meters, in addition to Geo-Coordinate position calculation from a bearing (in Degrees) and Distance (in Meters).  You can either enter the Coordinate values manually, or by clicking locate followed by clicking on the desired location on the pop-up map (See the section on Settings / Defaults to adjust the Coordinate type).
+Currently available is the conversion between Feet and Meters, in addition to Geo-Coordinate position calculation from a bearing (in Degrees) and Distance (in Meters).  You can either enter the Coordinate values manually, or by clicking locate button followed by clicking on the desired location on the pop-up map (See the section on Settings / Defaults to adjust the Coordinate type).
 <br /> <br /> 
 
 ![Tools 3](https://github.com/odskee/DCS-MCT/blob/main/Images/Tools2.png)
@@ -49,7 +49,7 @@ Currently support is the conversion between Feet and Meters, in addition to Geo-
 
 ## Settings
 
-MCT settings are divided into a number of categories - these should be self-explanatory!
+MCT settings are divided into a number of categories...
 
 <br />
 
@@ -85,7 +85,7 @@ Allows you to set the default units MCT will use to display information - these 
 
 You can add, edit and remove custom theatres from this section - for the purposes of DCS, coordinate calculation is computed from a known (usually centre) position based on an offset in meters.  When a new terrain is available, you can begin planning without requiring MCT to update by adding the map yourself.
 
-To locate the centre position - open the terrain in DCS mission editor, ensure your coordinate type is set to "Metric" and locate the X:0, Y:0 position.  Zoom in the maximum possible and place a marker on this point using Left Control + Y.  Copy the DCS computed coordinates from the pop-up into MCT.
+To locate the centre position - open the terrain in DCS mission editor, ensure your coordinate type is set to "Metric" and locate the X:0, Y:0 position.  Zoom in to the maximum possible and place a marker on this point using Left Control + Y.  Copy the DCS computed coordinates from the pop-up into MCT.
 
 <br />
 
