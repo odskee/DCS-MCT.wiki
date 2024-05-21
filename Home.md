@@ -19,6 +19,9 @@ Some of the main features available in the current release of MCT are:
 
 <br />
 
+**Get started with your first TacOp, check out [https://github.com/odskee/DCS-MCT/wiki/02.-TacPac-Builder](https://github.com/odskee/DCS-MCT/wiki/02.-TacPac-Builder)**.
+
+<br />
 ## Tools
 MCT has a growing number of tools available, which you can find on the 'Tools' page...
 
