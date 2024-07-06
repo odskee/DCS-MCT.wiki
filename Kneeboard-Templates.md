@@ -35,7 +35,7 @@ For some information, you may need to create repeating lists - such as when list
 `[[WAYPOINT_LIST_START]]`
 
 <br />
-Note that MCT will replace tags for listed items with empty values if used outside of a [&#65279;[LIST_START]&#65279;] tag but you CAN use non-list based tags inside lists.  For a full rundown of available lists and tags, see <a href="https://github.com/odskee/DCS-MCT/wiki/Kneeboard-Templates/mct-tags">"MCT Tags below"</a>
+Note that MCT will replace tags for listed items with empty values if used outside of a [&#65279;[LIST_START]&#65279;] tag but you CAN use non-list based tags inside lists.  For a full rundown of available lists and tags, see <a href="https://github.com/odskee/DCS-MCT/wiki/Kneeboard-Templates#mct-tags">"MCT Tags below"</a>
 
 <br /> <br />
 
