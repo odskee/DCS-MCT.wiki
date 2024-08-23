@@ -11,4 +11,6 @@ These functions are currently being developed and tested, some of which already 
 
 <br />
 
+**CAUTION:  Use third-party / custom MCT Routes at your own risk - allowing code you do not trust to run is never a good idea!**
+
 
