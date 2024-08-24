@@ -4,7 +4,7 @@ These functions are currently being developed and tested, some of which already 
 * \<Task\>ModeChange_AddWaypoint(bool) - Enable to allow click to place waypoint
 * \<Task\>ModeChange_AddBefore(bool) - Enable adding the waypoint before the currently selected WP
 * \<Task\>ModeChange_ToggleBulls(bool) - Enable the placement of Bullseye instead of Waypoint
-* \<Task\>MoveWaypoint(double, double, double, double, double) - Move a waypoint with the current position to the new position
+* \<Task\>MoveWaypoint(double, double, double, double, double) - Move a waypoint with the current position to the new position.  Optionally provide ground height (elevation).
 * \<Task\>WaypointSelectedFromMap(double, double) - The waypoint with the provided coordinates should be set as the currently selected
 
 **Note: Some or all of these are subject to change as this feature gets polished**
