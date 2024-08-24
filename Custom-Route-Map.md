@@ -1,4 +1,4 @@
-MCT uses <a href="https://leafletjs.com/">LeafletJSM</a> to provide the map UI and interaction options.  Behind the scenes, a number of public MCT functions are available to consume from within JavaScript that allow you to interact with the Op and various aspects.
+MCT uses <a href="https://leafletjs.com/">LeafletJS</a> to provide the map UI and interaction options.  Behind the scenes, a number of public MCT functions are available to consume from within JavaScript that allow you to interact with the Op and various aspects.
 
 These functions are currently being developed and tested, some of which already available include:
 * <Task>ModeChange_AddWaypoint(bool) - Enable to allow click to place waypoint
